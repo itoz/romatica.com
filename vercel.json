@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo 'no install: site/ is served as-is'",
+  "buildCommand": "echo 'no build: site/ is served as-is'",
+  "outputDirectory": "site",
+  "cleanUrls": false,
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
