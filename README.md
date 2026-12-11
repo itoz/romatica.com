@@ -1,3 +1,13 @@
+# romatica.com
+
+## 公開のしかた（2026-12〜）
+
+- Vercel（itoz-design チームの romatica-com）が、`site/` をそのまま配信する。master に push すると本番に出る
+- `site/` は、2020年に Firebase へ出したビルドのファイルをそのまま取ってきたもの。`src/`（create-react-app）は今の Node ではビルドが通らないので、記録として残してある
+- 以前は Firebase Hosting（romatica-b58a1）から出していた（`firebase.json`・`.firebaserc` はその名残）
+
+---
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
